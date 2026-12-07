@@ -10,7 +10,7 @@ export const profile = {
   initials: "LM",
   /** Ruta de tu foto dentro de /public (ej. "/avatar.jpg"), o null para mostrar las iniciales. */
   avatar: "/avatar.jpg" as string | null,
-  email: "leodeje12@gmail.com",
+  email: "233374@ids.upchiapas.edu.mx",
   links: [
     { label: "GitHub", href: "https://github.com/Terreneitorr" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/leonardo-de-jesus-mart%C3%ADnez-mart%C3%ADnez-365367421/" },
